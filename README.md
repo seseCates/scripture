@@ -1,6 +1,6 @@
 ![Try Django 1.11 Logo](https://cfe2-static.s3-us-west-2.amazonaws.com/media/projects/try-django-111/images/share/try_django_1_11_share.png)
 
-# detailed
+# scripture
 
 __coming soon__
 
